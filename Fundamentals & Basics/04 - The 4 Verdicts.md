@@ -6,10 +6,10 @@ This is where you decide an alert : Was the system right, or did it misfire?
 How do we even decide it?
 Think of it like this : If the system raised an alert, then it's Positive. Was the system right?? Then it's True.
 
-So... something bad that happened, an alert fired? It's a True Positive (TP).
-What if nothing bad happened, but an alert fired?? That'd be a False Positive. (FP)
-Now, if something bad *really* happened, but no alert was raised? False Negative (FN) (Mostly worked on by Tier 2 & Tier 3 Analysts, sometimes even SOC Engineers!).
-Lastly, if nothing bad happened and no alert was fired, it doesn't really matter and it's a True Negative. (TN)
+So... something bad that happened, an alert fired? It's a True Positive (TP).   
+What if nothing bad happened, but an alert fired?? That'd be a False Positive. (FP)     
+Now, if something bad *really* happened, but no alert was raised? False Negative (FN) (Mostly worked on by Tier 2 & Tier 3 Analysts, sometimes even SOC Engineers!).    
+Lastly, if nothing bad happened and no alert was fired, it doesn't really matter and it's a True Negative. (TN) 
 
 Now that you've understood that (Probably, XD), let's do some light practice.
 
